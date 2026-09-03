@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "build": {
+      "build-date": "2026-09-03",
+      "codified-date": "2026-01-01",
+      "platform": {
+        "reproducible": "true",
+        "version": "2.22.2"
+      },
+      "publication": "publication/2026-09-03",
+      "repositories": [
+        {
+          "commit": "d1ca35dd324e65c7fe59c4eadcaee4e15627fae2",
+          "name": "chickasawnation/law-xml"
+        },
+        {
+          "commit": "0616d147051fbabe9c636d09517d650b614b0d97",
+          "name": "chickasawnation/law-xml-codified"
+        }
+      ],
+      "search": {
+        "version": "v2"
+      }
+    },
+    "canonical-urls": {
+      "html": "",
+      "html-bulk": "https://github.com/chickasawnation/law-html",
+      "static-assets": "https://github.com/chickasawnation/law-static-assets",
+      "xml-bulk": "https://github.com/chickasawnation/law-xml"
+    },
+    "contact": {
+      "email": "help@openlawlib.org"
+    },
+    "description": "",
+    "history-start": "2026-01-01"
+  }
+}
