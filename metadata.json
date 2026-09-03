@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-09-03",
-      "codified-date": "2026-03-20",
+      "codified-date": "2026-03-23",
       "platform": {
         "reproducible": "true",
         "version": "2.22.2"
@@ -14,7 +14,7 @@
           "name": "chickasawnation/law-xml"
         },
         {
-          "commit": "0f1ab8893e00f179b81fe0e072e0bdadc1a76fb7",
+          "commit": "b045359d818628b3185e6966c3a420bcebb3ae81",
           "name": "chickasawnation/law-xml-codified"
         }
       ],
